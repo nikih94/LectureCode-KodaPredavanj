@@ -12,16 +12,20 @@ public class Box extends PostalItem {
         this.weight = weight;
     }
 
-    public double getWeight(){
-        return weight;
-    }
+
 
     public double getVolume(){
         return width * depth * height;
+    }
+
+    @Override
+    double getWeight() {
+        return weight;
     }
 
     public void describeBox(){
         System.out.println("Box of voloume: " + getVolume() +
                 ", weight: " + weight);
     }
+
 }
