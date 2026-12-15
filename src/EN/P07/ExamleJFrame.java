@@ -6,6 +6,33 @@ import java.awt.*;
 public class ExamleJFrame {
 
 
+    public static void gridLayoutExample(){
+        JFrame frame = new JFrame("Frame title");
+        frame.setSize(400,300);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setVisible(true);
+
+        JPanel panel = new JPanel(new GridLayout(2,3));
+
+        JButton b1 = new JButton("1");
+        JButton b2 = new JButton("2");
+        JButton b3 = new JButton("3");
+        JButton b4 = new JButton("4");
+        JButton b5 = new JButton("5");
+        JButton b6 = new JButton("6");
+        JButton b7 = new JButton("7");
+
+        panel.add(b1);
+        panel.add(b2);
+        panel.add(b3);
+        panel.add(b4);
+        panel.add(b5);
+        panel.add(b6);
+        panel.add(b7);
+
+        frame.add(panel);
+    }
+
     public static void borderLayoutExample(){
         // Create a new JFrame with the title "BorderLayout Example"
         JFrame frame = new JFrame("BorderLayout Example");
@@ -28,7 +55,6 @@ public class ExamleJFrame {
         frame.add(westButton, BorderLayout.WEST);
         frame.add(centerButton);
         frame.add(replace);
-        //frame.pack();
         frame.setVisible(true);
     }
 
@@ -75,6 +101,10 @@ public class ExamleJFrame {
     }
 
     static void main() {
-        SwingUtilities.invokeLater(ExamleJFrame::borderLayoutExample);
+        //SwingUtilities.invokeLater(ExamleJFrame::flowLayoutExample);
+
+//         SwingUtilities.invokeLater(ExamleJFrame::borderLayoutExample);
+        SwingUtilities.invokeLater(ExamleJFrame::gridLayoutExample);
+
     }
 }
